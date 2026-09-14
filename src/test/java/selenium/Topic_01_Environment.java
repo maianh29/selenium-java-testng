@@ -7,7 +7,7 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.annotations.Test;
 
 public class Topic_01_Environment {
-    WebDriver driver;
+    private WebDriver driver;
 
     @Test
     public void TC_01_Run_On_Firefox() {
