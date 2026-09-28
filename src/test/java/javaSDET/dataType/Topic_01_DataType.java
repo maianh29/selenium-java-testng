@@ -1,7 +1,6 @@
-package javaSDET.javaBasic;
+package javaSDET.dataType;
 
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.WebDriver;
+import javaSDET.javaBasic.IWebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.interactions.Actions;
 import selenium.Topic_01_Environment;
