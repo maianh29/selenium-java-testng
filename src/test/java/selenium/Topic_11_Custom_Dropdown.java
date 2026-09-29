@@ -200,7 +200,7 @@ public class Topic_11_Custom_Dropdown {
     @Test
     public void TC_08_Multiple_Select(){
         driver.get("http://multiple-select.wenzhixin.net.cn/templates/template.html?v=189&url=basic.html");
-
+        //làm sau
     }
 
     //Reusable Method: hàm tái sử dụng
