@@ -16,16 +16,14 @@ public class Topic_02_Template {
     @BeforeClass
     public void initBrowser(){
         driver = new FirefoxDriver();
-        driver.get("https://www.facebook.com/");
         driver.manage().window().maximize();
         //Chờ cho element xuất hiện để thao tác trong 30s
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
-
     }
 
     @Test
     public void TC_01_() {
-
+        driver.get("");
     }
 
     @AfterClass

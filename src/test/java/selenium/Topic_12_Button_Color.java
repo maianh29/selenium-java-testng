@@ -3,7 +3,6 @@ package selenium;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.support.Color;
 import org.testng.Assert;
@@ -16,7 +15,7 @@ import java.time.Duration;
 //Topic 32
 //TC 01: https://docs.google.com/document/d/1kPgRirztWIC9R_XiZFNYI3E0KVWfrzf2x_Het5MRj3s/edit?tab=t.0#heading=h.zg8vyw1whenb
 
-public class Topic_12_Button {
+public class Topic_12_Button_Color {
     WebDriver driver;
 
     @BeforeClass
