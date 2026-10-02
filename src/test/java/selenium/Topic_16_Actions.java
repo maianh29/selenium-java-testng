@@ -217,7 +217,7 @@ public class Topic_16_Actions {
     }
 
     @Test
-    public void TC_06_DragDrop_HTML5_Offset() throws InterruptedException, IOException, AWTException {
+    public void TC_09_DragDrop_HTML5_Offset() throws InterruptedException, IOException, AWTException {
         driver.get("http://the-internet.herokuapp.com/drag_and_drop");
 
         String sourceXpath = "//div[@id='column-a']";
