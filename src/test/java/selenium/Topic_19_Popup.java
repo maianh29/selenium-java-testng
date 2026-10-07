@@ -14,7 +14,8 @@ import org.testng.annotations.Test;
 import java.time.Duration;
 import java.util.List;
 
-//Topic
+//Topic 44,45
+//TC1->7: https://docs.google.com/document/d/1IZn3_cDV95SRT7RuEl8NWjxw4IPmjwMpd38-HmXfgYM/edit?tab=t.0#heading=h.cxu8yfk2vzn1
 
 public class Topic_19_Popup {
     WebDriver driver;
