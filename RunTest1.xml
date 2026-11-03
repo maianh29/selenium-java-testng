@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Live Guru">
+    <parameter name="server" value="Production"/>
+
+    <listeners>
+        <listener class-name="javaSDET.testng.listener.ScreenshotListener"></listener>
+    </listeners>
+
+    <test name="Run on Chrome" preserve-order="false">
+        <parameter name="browser" value="Chrome"/>
+
+       <!-- <packages>
+            <package name="javaSDET.testng"/>
+        </packages>-->
+
+        <classes>
+            <class name="javaSDET.testng.Topic_13_Listener"/>
+
+
+            <class name="javaSDET.testng.Topic_11_Timeout"/>
+            <class name="javaSDET.testng.Topic_03_Group"/>
+            <class name="javaSDET.testng.Topic_01_Annotation"/>
+            <class name="javaSDET.testng.Topic_05_Priority"/>
+            <class name="javaSDET.testng.Topic_08_Data_Provider"/>
+            <class name="javaSDET.testng.Topic_02_Assert"/>
+            <class name="javaSDET.testng.Topic_06_Skip"/>
+            <class name="javaSDET.testng.Topic_07_Description"/>
+            <class name="javaSDET.testng.Topic_10_Loop"/>
+            <class name="javaSDET.testng.Topic_04_Always_Run"/>
+            <class name="javaSDET.testng.Topic_09_Multiple_Browser"/>
+
+        <!--    <class name="javaSDET.testng.product.Product_01_CRUD"></class>
+            <class name="javaSDET.testng.payment.Payment_01_CRUD"></class>-->
+        </classes>
+    </test>
+
+</suite>
+
+<!--https://testng.org/#_testng_xml-->

@@ -1,0 +1,14 @@
+  <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Live Guru - Payment">
+
+    <test name="Run on Chrome">
+        <classes>
+            <class name="javaSDET.testng.payment.Payment_01_CRUD"/>
+        </classes>
+    </test>
+
+</suite>
+
+<!--https://testng.org/#_testng_xml-->

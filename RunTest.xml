@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Live Guru" verbose="1" parallel="tests" thread-count="3">
+    <parameter name="server" value="Production"/>
+
+    <test name="Run on Chrome">
+
+<!--    <groups>
+            <run>
+                <exclude name="regression"/>
+            </run>
+        </groups>
+
+        <packages>
+            <package name="javaSDET.testng.payment"></package>
+            <package name="javaSDET.testng.product"></package>
+            <package name="javaSDET.testng"></package>
+        </packages>-->
+        <parameter name="browser" value="Chrome"/>
+        <classes>
+   <!--     <class name="javaSDET.testng.Topic_05_Priority"/>
+            <methods>
+                <include name="TC_01"></include>
+            </methods>-->
+            <class name="javaSDET.testng.Topic_09_Multiple_Browser"/>
+        </classes>
+    </test>
+
+    <test name="Run on Edge">
+        <parameter name="browser" value="Edge"/>
+
+        <packages>
+            <package name="testng"/>
+            <package name="payment"/>
+            <package name="product"/>
+        </packages>
+
+        <!--
+        classes>
+            <class name="javaSDET.testng.Topic_01_Annotation"/>
+            <class name="javaSDET.testng.Topic_02_Assert"/>
+            <class name="javaSDET.testng.Topic_03_Group"/>
+            <class name="javaSDET.testng.Topic_04_Always_Run"/>
+            <class name="javaSDET.testng.Topic_05_Priority"/>
+            <class name="javaSDET.testng.Topic_06_Skip"/>
+            <class name="javaSDET.testng.Topic_07_Description"/>
+            <class name="javaSDET.testng.Topic_08_Data_Provider"/>
+            <class name="javaSDET.testng.Topic_09_Multiple_Browser"/>
+            <class name="javaSDET.testng.Topic_10_Loop"/>
+            <class name="javaSDET.testng.Topic_11_Timeout"/>
+
+            <class name="javaSDET.testng.product.Product_01_CRUD"></class>
+            <class name="javaSDET.testng.payment.Payment_01_CRUD"></class>
+        </classes>-->
+    </test>
+
+    <test name="Run on Firefox">
+<!--        <parameter name="browser" value="Firefox"/>-->
+        <classes>
+            <class name="javaSDET.testng.Topic_09_Multiple_Browser"/>
+        </classes>
+    </test>
+
+    <test name="Run on Opera">
+        <parameter name="browser" value="Opera"/>
+        <classes>
+            <class name="javaSDET.testng.Topic_09_Multiple_Browser"/>
+        </classes>
+    </test>
+
+</suite>
+
+<!--https://testng.org/#_testng_xml-->
